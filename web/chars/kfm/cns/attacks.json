@@ -1,0 +1,234 @@
+{
+  "states": [
+    {
+      "statedef": 200,
+      "anim": 200,
+      "type": "S",
+      "movetype": "A",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "PowerAdd",
+          "value": 10,
+          "trigger1": "Time = 0"
+        },
+        {
+          "type": "PlaySnd",
+          "value": [
+            0,
+            0
+          ],
+          "trigger1": "Time = 1"
+        },
+        {
+          "type": "HitDef",
+          "damage": [
+            23,
+            0
+          ],
+          "trigger1": "AnimElem = 3",
+          "pausetime": [
+            8,
+            8
+          ],
+          "ground.hittime": 11
+        },
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "AnimTime = 0"
+        }
+      ],
+      "velset": [
+        0,
+        0
+      ]
+    },
+    {
+      "statedef": 210,
+      "anim": 210,
+      "type": "S",
+      "movetype": "A",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "PowerAdd",
+          "value": 30,
+          "trigger1": "Time = 0"
+        },
+        {
+          "type": "PlaySnd",
+          "value": [
+            0,
+            4
+          ],
+          "trigger1": "Time = 2"
+        },
+        {
+          "type": "HitDef",
+          "damage": 57,
+          "trigger1": "AnimElem = 3",
+          "pausetime": [
+            12,
+            12
+          ],
+          "ground.hittime": 16
+        },
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "AnimTime = 0"
+        }
+      ],
+      "velset": [
+        0,
+        0
+      ]
+    },
+    {
+      "statedef": 230,
+      "anim": 230,
+      "type": "S",
+      "movetype": "A",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "PowerAdd",
+          "value": 11,
+          "trigger1": "Time = 0"
+        },
+        {
+          "type": "PlaySnd",
+          "value": [
+            0,
+            1
+          ],
+          "trigger1": "Time = 2"
+        },
+        {
+          "type": "HitDef",
+          "damage": 26,
+          "trigger1": "Time = 0",
+          "pausetime": [
+            12,
+            12
+          ],
+          "ground.hittime": 14
+        },
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "AnimTime = 0"
+        }
+      ],
+      "velset": [
+        0,
+        0
+      ]
+    },
+    {
+      "statedef": 240,
+      "anim": 240,
+      "type": "S",
+      "movetype": "A",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "PowerAdd",
+          "value": 30,
+          "trigger1": "Time = 0"
+        },
+        {
+          "type": "PlaySnd",
+          "value": [
+            0,
+            1
+          ],
+          "trigger1": "Time = 2"
+        },
+        {
+          "type": "HitDef",
+          "damage": 63,
+          "trigger1": "Time = 0",
+          "pausetime": [
+            12,
+            12
+          ],
+          "ground.hittime": 17
+        },
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "AnimTime = 0"
+        }
+      ],
+      "velset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "global": [
+    {
+      "type": "ChangeState",
+      "value": 210,
+      "triggerall": "ctrl",
+      "trigger1": "command = \"y\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 200,
+      "triggerall": "ctrl",
+      "trigger1": "command = \"x\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 240,
+      "triggerall": "ctrl",
+      "trigger1": "command = \"b\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 230,
+      "triggerall": "ctrl",
+      "trigger1": "command = \"a\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 40,
+      "triggerall": "ctrl",
+      "trigger1": "command = \"up\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 11,
+      "triggerall": [
+        "ctrl",
+        "StateNo != 11"
+      ],
+      "trigger1": "command = \"holddown\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 20,
+      "triggerall": [
+        "ctrl",
+        "StateNo != 20"
+      ],
+      "trigger1": "command = \"holdfwd\""
+    },
+    {
+      "type": "ChangeState",
+      "value": 21,
+      "triggerall": [
+        "ctrl",
+        "StateNo != 21"
+      ],
+      "trigger1": "command = \"holdback\""
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "holdfwd",
+    "command": "/F",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "holdback",
+    "command": "/B",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "holddown",
+    "command": "/D",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "up",
+    "command": "U",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "x",
+    "command": "x",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "y",
+    "command": "y",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "a",
+    "command": "a",
+    "time": 15,
+    "buffer.time": 1
+  },
+  {
+    "name": "b",
+    "command": "b",
+    "time": 15,
+    "buffer.time": 1
+  }
+]

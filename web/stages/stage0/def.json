@@ -1,0 +1,19 @@
+{
+  "name": "Training Room",
+  "type": "pelea",
+  "capabilities": [
+    "lineal"
+  ],
+  "width": 320,
+  "height": 240,
+  "floor": 190,
+  "bounds": [
+    15,
+    305
+  ],
+  "spawns": [
+    90,
+    230
+  ],
+  "background": "stage0.png"
+}

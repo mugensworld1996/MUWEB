@@ -1,0 +1,2625 @@
+{
+  "groups": [
+    {
+      "group": 9000,
+      "elements": [
+        {
+          "element": 1,
+          "axis": [
+            0,
+            0
+          ],
+          "file": "sprites/9000/1.png"
+        },
+        {
+          "element": 0,
+          "axis": [
+            0,
+            0
+          ],
+          "file": "sprites/9000/0.png"
+        }
+      ]
+    },
+    {
+      "group": 0,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            18,
+            105
+          ],
+          "file": "sprites/0/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            18,
+            104
+          ],
+          "file": "sprites/0/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            18,
+            104
+          ],
+          "file": "sprites/0/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            18,
+            104
+          ],
+          "file": "sprites/0/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            18,
+            104
+          ],
+          "file": "sprites/0/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            18,
+            104
+          ],
+          "file": "sprites/0/5.png"
+        }
+      ]
+    },
+    {
+      "group": 5,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            105
+          ],
+          "file": "sprites/5/0.png"
+        }
+      ]
+    },
+    {
+      "group": 6,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            73
+          ],
+          "file": "sprites/6/0.png"
+        }
+      ]
+    },
+    {
+      "group": 11,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            17,
+            91
+          ],
+          "file": "sprites/11/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            17,
+            79
+          ],
+          "file": "sprites/11/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            18,
+            73
+          ],
+          "file": "sprites/11/2.png"
+        }
+      ]
+    },
+    {
+      "group": 20,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            22,
+            108
+          ],
+          "file": "sprites/20/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            16,
+            109
+          ],
+          "file": "sprites/20/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            11,
+            109
+          ],
+          "file": "sprites/20/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            12,
+            108
+          ],
+          "file": "sprites/20/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            17,
+            107
+          ],
+          "file": "sprites/20/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            20,
+            105
+          ],
+          "file": "sprites/20/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            22,
+            104
+          ],
+          "file": "sprites/20/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            22,
+            106
+          ],
+          "file": "sprites/20/7.png"
+        },
+        {
+          "element": 8,
+          "axis": [
+            22,
+            108
+          ],
+          "file": "sprites/20/8.png"
+        },
+        {
+          "element": 9,
+          "axis": [
+            16,
+            109
+          ],
+          "file": "sprites/20/9.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            11,
+            109
+          ],
+          "file": "sprites/20/10.png"
+        },
+        {
+          "element": 11,
+          "axis": [
+            12,
+            108
+          ],
+          "file": "sprites/20/11.png"
+        },
+        {
+          "element": 12,
+          "axis": [
+            17,
+            107
+          ],
+          "file": "sprites/20/12.png"
+        },
+        {
+          "element": 13,
+          "axis": [
+            20,
+            105
+          ],
+          "file": "sprites/20/13.png"
+        },
+        {
+          "element": 14,
+          "axis": [
+            22,
+            104
+          ],
+          "file": "sprites/20/14.png"
+        },
+        {
+          "element": 15,
+          "axis": [
+            22,
+            106
+          ],
+          "file": "sprites/20/15.png"
+        }
+      ]
+    },
+    {
+      "group": 21,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            22,
+            110
+          ],
+          "file": "sprites/21/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            17,
+            111
+          ],
+          "file": "sprites/21/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            17,
+            111
+          ],
+          "file": "sprites/21/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            17,
+            110
+          ],
+          "file": "sprites/21/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            17,
+            109
+          ],
+          "file": "sprites/21/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            20,
+            107
+          ],
+          "file": "sprites/21/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            22,
+            106
+          ],
+          "file": "sprites/21/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            22,
+            108
+          ],
+          "file": "sprites/21/7.png"
+        },
+        {
+          "element": 8,
+          "axis": [
+            22,
+            110
+          ],
+          "file": "sprites/21/8.png"
+        },
+        {
+          "element": 9,
+          "axis": [
+            17,
+            111
+          ],
+          "file": "sprites/21/9.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            17,
+            111
+          ],
+          "file": "sprites/21/10.png"
+        },
+        {
+          "element": 11,
+          "axis": [
+            17,
+            110
+          ],
+          "file": "sprites/21/11.png"
+        },
+        {
+          "element": 12,
+          "axis": [
+            17,
+            109
+          ],
+          "file": "sprites/21/12.png"
+        },
+        {
+          "element": 13,
+          "axis": [
+            20,
+            107
+          ],
+          "file": "sprites/21/13.png"
+        },
+        {
+          "element": 14,
+          "axis": [
+            22,
+            106
+          ],
+          "file": "sprites/21/14.png"
+        },
+        {
+          "element": 15,
+          "axis": [
+            22,
+            108
+          ],
+          "file": "sprites/21/15.png"
+        }
+      ]
+    },
+    {
+      "group": 41,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            18,
+            117
+          ],
+          "file": "sprites/41/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            17,
+            110
+          ],
+          "file": "sprites/41/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            17,
+            102
+          ],
+          "file": "sprites/41/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            17,
+            95
+          ],
+          "file": "sprites/41/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            16,
+            93
+          ],
+          "file": "sprites/41/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            17,
+            102
+          ],
+          "file": "sprites/41/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            17,
+            110
+          ],
+          "file": "sprites/41/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            17,
+            116
+          ],
+          "file": "sprites/41/7.png"
+        },
+        {
+          "element": 8,
+          "axis": [
+            17,
+            116
+          ],
+          "file": "sprites/41/8.png"
+        }
+      ]
+    },
+    {
+      "group": 42,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            21,
+            116
+          ],
+          "file": "sprites/42/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            20,
+            109
+          ],
+          "file": "sprites/42/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            18,
+            90
+          ],
+          "file": "sprites/42/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            27,
+            77
+          ],
+          "file": "sprites/42/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            19,
+            85
+          ],
+          "file": "sprites/42/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            31,
+            79
+          ],
+          "file": "sprites/42/5.png"
+        }
+      ]
+    },
+    {
+      "group": 43,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            18,
+            116
+          ],
+          "file": "sprites/43/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            17,
+            110
+          ],
+          "file": "sprites/43/1.png"
+        }
+      ]
+    },
+    {
+      "group": 100,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            38,
+            99
+          ],
+          "file": "sprites/100/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            55,
+            101
+          ],
+          "file": "sprites/100/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            36,
+            106
+          ],
+          "file": "sprites/100/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            37,
+            99
+          ],
+          "file": "sprites/100/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            55,
+            101
+          ],
+          "file": "sprites/100/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            33,
+            106
+          ],
+          "file": "sprites/100/5.png"
+        }
+      ]
+    },
+    {
+      "group": 181,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            108
+          ],
+          "file": "sprites/181/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            12,
+            113
+          ],
+          "file": "sprites/181/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            13,
+            113
+          ],
+          "file": "sprites/181/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            12,
+            112
+          ],
+          "file": "sprites/181/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            13,
+            104
+          ],
+          "file": "sprites/181/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            13,
+            89
+          ],
+          "file": "sprites/181/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            13,
+            85
+          ],
+          "file": "sprites/181/6.png"
+        }
+      ]
+    },
+    {
+      "group": 191,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            14,
+            13
+          ],
+          "file": "sprites/191/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            18,
+            8
+          ],
+          "file": "sprites/191/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            14,
+            12
+          ],
+          "file": "sprites/191/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            8,
+            18
+          ],
+          "file": "sprites/191/3.png"
+        }
+      ]
+    },
+    {
+      "group": 192,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            17,
+            14
+          ],
+          "file": "sprites/192/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            15,
+            16
+          ],
+          "file": "sprites/192/1.png"
+        }
+      ]
+    },
+    {
+      "group": 120,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            22,
+            104
+          ],
+          "file": "sprites/120/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            26,
+            104
+          ],
+          "file": "sprites/120/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            30,
+            104
+          ],
+          "file": "sprites/120/2.png"
+        }
+      ]
+    },
+    {
+      "group": 121,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            72
+          ],
+          "file": "sprites/121/0.png"
+        }
+      ]
+    },
+    {
+      "group": 122,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            100
+          ],
+          "file": "sprites/122/0.png"
+        }
+      ]
+    },
+    {
+      "group": 5000,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            23,
+            105
+          ],
+          "file": "sprites/5000/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            31,
+            104
+          ],
+          "file": "sprites/5000/10.png"
+        },
+        {
+          "element": 11,
+          "axis": [
+            38,
+            94
+          ],
+          "file": "sprites/5000/11.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            53,
+            88
+          ],
+          "file": "sprites/5000/20.png"
+        },
+        {
+          "element": 21,
+          "axis": [
+            53,
+            89
+          ],
+          "file": "sprites/5000/21.png"
+        }
+      ]
+    },
+    {
+      "group": 5001,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            20,
+            50
+          ],
+          "file": "sprites/5001/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            27,
+            50
+          ],
+          "file": "sprites/5001/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            40,
+            34
+          ],
+          "file": "sprites/5001/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5002,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            20
+          ],
+          "file": "sprites/5002/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            15,
+            20
+          ],
+          "file": "sprites/5002/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            18,
+            17
+          ],
+          "file": "sprites/5002/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5010,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            31,
+            96
+          ],
+          "file": "sprites/5010/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            34,
+            87
+          ],
+          "file": "sprites/5010/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            35,
+            80
+          ],
+          "file": "sprites/5010/20.png"
+        },
+        {
+          "element": 21,
+          "axis": [
+            35,
+            81
+          ],
+          "file": "sprites/5010/21.png"
+        }
+      ]
+    },
+    {
+      "group": 5011,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            15,
+            43
+          ],
+          "file": "sprites/5011/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            17,
+            39
+          ],
+          "file": "sprites/5011/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            15,
+            31
+          ],
+          "file": "sprites/5011/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5012,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            24,
+            18
+          ],
+          "file": "sprites/5012/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            28,
+            16
+          ],
+          "file": "sprites/5012/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            30,
+            14
+          ],
+          "file": "sprites/5012/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5020,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            20,
+            74
+          ],
+          "file": "sprites/5020/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            28,
+            72
+          ],
+          "file": "sprites/5020/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            39,
+            60
+          ],
+          "file": "sprites/5020/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5030,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            38,
+            107
+          ],
+          "file": "sprites/5030/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            49,
+            98
+          ],
+          "file": "sprites/5030/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            49,
+            80
+          ],
+          "file": "sprites/5030/20.png"
+        },
+        {
+          "element": 30,
+          "axis": [
+            58,
+            90
+          ],
+          "file": "sprites/5030/30.png"
+        },
+        {
+          "element": 31,
+          "axis": [
+            58,
+            90
+          ],
+          "file": "sprites/5030/31.png"
+        },
+        {
+          "element": 40,
+          "axis": [
+            47,
+            103
+          ],
+          "file": "sprites/5030/40.png"
+        },
+        {
+          "element": 50,
+          "axis": [
+            35,
+            120
+          ],
+          "file": "sprites/5030/50.png"
+        }
+      ]
+    },
+    {
+      "group": 5031,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            38,
+            44
+          ],
+          "file": "sprites/5031/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            48,
+            37
+          ],
+          "file": "sprites/5031/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            44,
+            37
+          ],
+          "file": "sprites/5031/20.png"
+        },
+        {
+          "element": 30,
+          "axis": [
+            52,
+            34
+          ],
+          "file": "sprites/5031/30.png"
+        },
+        {
+          "element": 40,
+          "axis": [
+            43,
+            42
+          ],
+          "file": "sprites/5031/40.png"
+        },
+        {
+          "element": 50,
+          "axis": [
+            33,
+            58
+          ],
+          "file": "sprites/5031/50.png"
+        }
+      ]
+    },
+    {
+      "group": 5032,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            17,
+            16
+          ],
+          "file": "sprites/5032/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            19,
+            20
+          ],
+          "file": "sprites/5032/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            18,
+            29
+          ],
+          "file": "sprites/5032/20.png"
+        },
+        {
+          "element": 30,
+          "axis": [
+            20,
+            40
+          ],
+          "file": "sprites/5032/30.png"
+        },
+        {
+          "element": 40,
+          "axis": [
+            18,
+            62
+          ],
+          "file": "sprites/5032/40.png"
+        },
+        {
+          "element": 50,
+          "axis": [
+            15,
+            88
+          ],
+          "file": "sprites/5032/50.png"
+        }
+      ]
+    },
+    {
+      "group": 5040,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            49,
+            45
+          ],
+          "file": "sprites/5040/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            49,
+            63
+          ],
+          "file": "sprites/5040/1.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            50,
+            33
+          ],
+          "file": "sprites/5040/10.png"
+        },
+        {
+          "element": 11,
+          "axis": [
+            18,
+            67
+          ],
+          "file": "sprites/5040/11.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            49,
+            55
+          ],
+          "file": "sprites/5040/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5041,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            44,
+            37
+          ],
+          "file": "sprites/5041/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            51,
+            22
+          ],
+          "file": "sprites/5041/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            44,
+            45
+          ],
+          "file": "sprites/5041/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5042,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            18,
+            29
+          ],
+          "file": "sprites/5042/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            19,
+            30
+          ],
+          "file": "sprites/5042/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            17,
+            39
+          ],
+          "file": "sprites/5042/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5060,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            23,
+            107
+          ],
+          "file": "sprites/5060/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            23,
+            107
+          ],
+          "file": "sprites/5060/1.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            19,
+            113
+          ],
+          "file": "sprites/5060/10.png"
+        }
+      ]
+    },
+    {
+      "group": 5061,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            25,
+            40
+          ],
+          "file": "sprites/5061/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            13,
+            63
+          ],
+          "file": "sprites/5061/10.png"
+        }
+      ]
+    },
+    {
+      "group": 5062,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            20,
+            7
+          ],
+          "file": "sprites/5062/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            11,
+            95
+          ],
+          "file": "sprites/5062/10.png"
+        }
+      ]
+    },
+    {
+      "group": 5070,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            41,
+            115
+          ],
+          "file": "sprites/5070/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            58,
+            105
+          ],
+          "file": "sprites/5070/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            60,
+            92
+          ],
+          "file": "sprites/5070/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5071,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            42,
+            47
+          ],
+          "file": "sprites/5071/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            56,
+            39
+          ],
+          "file": "sprites/5071/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            60,
+            18
+          ],
+          "file": "sprites/5071/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5072,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            57,
+            20
+          ],
+          "file": "sprites/5072/0.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            78,
+            19
+          ],
+          "file": "sprites/5072/10.png"
+        },
+        {
+          "element": 20,
+          "axis": [
+            91,
+            12
+          ],
+          "file": "sprites/5072/20.png"
+        }
+      ]
+    },
+    {
+      "group": 5300,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            31,
+            82
+          ],
+          "file": "sprites/5300/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            31,
+            81
+          ],
+          "file": "sprites/5300/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            31,
+            79
+          ],
+          "file": "sprites/5300/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            31,
+            78
+          ],
+          "file": "sprites/5300/3.png"
+        }
+      ]
+    },
+    {
+      "group": 200,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            105
+          ],
+          "file": "sprites/200/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            14,
+            105
+          ],
+          "file": "sprites/200/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            14,
+            105
+          ],
+          "file": "sprites/200/2.png"
+        }
+      ]
+    },
+    {
+      "group": 210,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            11,
+            100
+          ],
+          "file": "sprites/210/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            7,
+            97
+          ],
+          "file": "sprites/210/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            6,
+            101
+          ],
+          "file": "sprites/210/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            13,
+            103
+          ],
+          "file": "sprites/210/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            13,
+            103
+          ],
+          "file": "sprites/210/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            14,
+            104
+          ],
+          "file": "sprites/210/5.png"
+        }
+      ]
+    },
+    {
+      "group": 230,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            18,
+            108
+          ],
+          "file": "sprites/230/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            11,
+            106
+          ],
+          "file": "sprites/230/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            11,
+            107
+          ],
+          "file": "sprites/230/2.png"
+        }
+      ]
+    },
+    {
+      "group": 240,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            21,
+            106
+          ],
+          "file": "sprites/240/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            19,
+            106
+          ],
+          "file": "sprites/240/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            26,
+            104
+          ],
+          "file": "sprites/240/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            22,
+            104
+          ],
+          "file": "sprites/240/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            14,
+            104
+          ],
+          "file": "sprites/240/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            6,
+            104
+          ],
+          "file": "sprites/240/5.png"
+        }
+      ]
+    },
+    {
+      "group": 400,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            73
+          ],
+          "file": "sprites/400/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            18,
+            73
+          ],
+          "file": "sprites/400/1.png"
+        }
+      ]
+    },
+    {
+      "group": 410,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            12,
+            83
+          ],
+          "file": "sprites/410/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            12,
+            83
+          ],
+          "file": "sprites/410/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            12,
+            84
+          ],
+          "file": "sprites/410/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            11,
+            94
+          ],
+          "file": "sprites/410/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            12,
+            88
+          ],
+          "file": "sprites/410/4.png"
+        }
+      ]
+    },
+    {
+      "group": 430,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            20,
+            72
+          ],
+          "file": "sprites/430/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            28,
+            64
+          ],
+          "file": "sprites/430/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            32,
+            60
+          ],
+          "file": "sprites/430/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            31,
+            60
+          ],
+          "file": "sprites/430/3.png"
+        }
+      ]
+    },
+    {
+      "group": 440,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            14,
+            71
+          ],
+          "file": "sprites/440/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            19,
+            62
+          ],
+          "file": "sprites/440/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            11,
+            62
+          ],
+          "file": "sprites/440/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            22,
+            65
+          ],
+          "file": "sprites/440/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            18,
+            65
+          ],
+          "file": "sprites/440/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            14,
+            64
+          ],
+          "file": "sprites/440/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            19,
+            63
+          ],
+          "file": "sprites/440/6.png"
+        }
+      ]
+    },
+    {
+      "group": 600,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            97
+          ],
+          "file": "sprites/600/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            17,
+            97
+          ],
+          "file": "sprites/600/1.png"
+        }
+      ]
+    },
+    {
+      "group": 610,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            30,
+            102
+          ],
+          "file": "sprites/610/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            12,
+            98
+          ],
+          "file": "sprites/610/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            17,
+            94
+          ],
+          "file": "sprites/610/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            13,
+            97
+          ],
+          "file": "sprites/610/3.png"
+        }
+      ]
+    },
+    {
+      "group": 630,
+      "elements": [
+        {
+          "element": 1,
+          "axis": [
+            27,
+            97
+          ],
+          "file": "sprites/630/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            25,
+            97
+          ],
+          "file": "sprites/630/2.png"
+        }
+      ]
+    },
+    {
+      "group": 640,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            99
+          ],
+          "file": "sprites/640/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            30,
+            97
+          ],
+          "file": "sprites/640/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            28,
+            97
+          ],
+          "file": "sprites/640/2.png"
+        }
+      ]
+    },
+    {
+      "group": 800,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            14,
+            103
+          ],
+          "file": "sprites/800/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            14,
+            97
+          ],
+          "file": "sprites/800/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            13,
+            92
+          ],
+          "file": "sprites/800/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            13,
+            88
+          ],
+          "file": "sprites/800/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            15,
+            90
+          ],
+          "file": "sprites/800/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            12,
+            104
+          ],
+          "file": "sprites/800/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            12,
+            100
+          ],
+          "file": "sprites/800/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            15,
+            100
+          ],
+          "file": "sprites/800/7.png"
+        },
+        {
+          "element": 8,
+          "axis": [
+            24,
+            95
+          ],
+          "file": "sprites/800/8.png"
+        },
+        {
+          "element": 9,
+          "axis": [
+            29,
+            111
+          ],
+          "file": "sprites/800/9.png"
+        },
+        {
+          "element": 10,
+          "axis": [
+            49,
+            88
+          ],
+          "file": "sprites/800/10.png"
+        },
+        {
+          "element": 11,
+          "axis": [
+            39,
+            86
+          ],
+          "file": "sprites/800/11.png"
+        },
+        {
+          "element": 12,
+          "axis": [
+            37,
+            86
+          ],
+          "file": "sprites/800/12.png"
+        }
+      ]
+    },
+    {
+      "group": 1000,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            39,
+            94
+          ],
+          "file": "sprites/1000/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            49,
+            89
+          ],
+          "file": "sprites/1000/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            49,
+            89
+          ],
+          "file": "sprites/1000/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            54,
+            83
+          ],
+          "file": "sprites/1000/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            54,
+            83
+          ],
+          "file": "sprites/1000/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            54,
+            83
+          ],
+          "file": "sprites/1000/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            54,
+            83
+          ],
+          "file": "sprites/1000/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            53,
+            86
+          ],
+          "file": "sprites/1000/7.png"
+        }
+      ]
+    },
+    {
+      "group": 1050,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            99
+          ],
+          "file": "sprites/1050/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            18,
+            102
+          ],
+          "file": "sprites/1050/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            24,
+            114
+          ],
+          "file": "sprites/1050/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            27,
+            115
+          ],
+          "file": "sprites/1050/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            27,
+            115
+          ],
+          "file": "sprites/1050/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            23,
+            113
+          ],
+          "file": "sprites/1050/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            18,
+            113
+          ],
+          "file": "sprites/1050/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            16,
+            115
+          ],
+          "file": "sprites/1050/7.png"
+        }
+      ]
+    },
+    {
+      "group": 1052,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            19,
+            99
+          ],
+          "file": "sprites/1052/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            15,
+            85
+          ],
+          "file": "sprites/1052/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            15,
+            91
+          ],
+          "file": "sprites/1052/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            18,
+            106
+          ],
+          "file": "sprites/1052/3.png"
+        }
+      ]
+    },
+    {
+      "group": 1055,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            36,
+            107
+          ],
+          "file": "sprites/1055/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            29,
+            108
+          ],
+          "file": "sprites/1055/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            26,
+            109
+          ],
+          "file": "sprites/1055/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            20,
+            118
+          ],
+          "file": "sprites/1055/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            18,
+            110
+          ],
+          "file": "sprites/1055/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            18,
+            113
+          ],
+          "file": "sprites/1055/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            19,
+            113
+          ],
+          "file": "sprites/1055/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            19,
+            112
+          ],
+          "file": "sprites/1055/7.png"
+        }
+      ]
+    },
+    {
+      "group": 1100,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            14,
+            103
+          ],
+          "file": "sprites/1100/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            14,
+            103
+          ],
+          "file": "sprites/1100/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            12,
+            102
+          ],
+          "file": "sprites/1100/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            11,
+            102
+          ],
+          "file": "sprites/1100/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            10,
+            104
+          ],
+          "file": "sprites/1100/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            7,
+            139
+          ],
+          "file": "sprites/1100/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            7,
+            132
+          ],
+          "file": "sprites/1100/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            7,
+            132
+          ],
+          "file": "sprites/1100/7.png"
+        },
+        {
+          "element": 8,
+          "axis": [
+            7,
+            128
+          ],
+          "file": "sprites/1100/8.png"
+        },
+        {
+          "element": 9,
+          "axis": [
+            8,
+            113
+          ],
+          "file": "sprites/1100/9.png"
+        }
+      ]
+    },
+    {
+      "group": 1210,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            20,
+            106
+          ],
+          "file": "sprites/1210/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            21,
+            107
+          ],
+          "file": "sprites/1210/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            18,
+            105
+          ],
+          "file": "sprites/1210/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            15,
+            104
+          ],
+          "file": "sprites/1210/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            13,
+            93
+          ],
+          "file": "sprites/1210/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            15,
+            93
+          ],
+          "file": "sprites/1210/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            18,
+            95
+          ],
+          "file": "sprites/1210/6.png"
+        }
+      ]
+    },
+    {
+      "group": 1300,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            17,
+            105
+          ],
+          "file": "sprites/1300/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            17,
+            105
+          ],
+          "file": "sprites/1300/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            17,
+            105
+          ],
+          "file": "sprites/1300/2.png"
+        }
+      ]
+    },
+    {
+      "group": 1320,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            71
+          ],
+          "file": "sprites/1320/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            16,
+            71
+          ],
+          "file": "sprites/1320/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            19,
+            71
+          ],
+          "file": "sprites/1320/2.png"
+        }
+      ]
+    },
+    {
+      "group": 1340,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            101
+          ],
+          "file": "sprites/1340/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            16,
+            101
+          ],
+          "file": "sprites/1340/1.png"
+        }
+      ]
+    },
+    {
+      "group": 1400,
+      "elements": [
+        {
+          "element": 0,
+          "axis": [
+            16,
+            78
+          ],
+          "file": "sprites/1400/0.png"
+        },
+        {
+          "element": 1,
+          "axis": [
+            15,
+            78
+          ],
+          "file": "sprites/1400/1.png"
+        },
+        {
+          "element": 2,
+          "axis": [
+            35,
+            76
+          ],
+          "file": "sprites/1400/2.png"
+        },
+        {
+          "element": 3,
+          "axis": [
+            26,
+            106
+          ],
+          "file": "sprites/1400/3.png"
+        },
+        {
+          "element": 4,
+          "axis": [
+            26,
+            106
+          ],
+          "file": "sprites/1400/4.png"
+        },
+        {
+          "element": 5,
+          "axis": [
+            26,
+            106
+          ],
+          "file": "sprites/1400/5.png"
+        },
+        {
+          "element": 6,
+          "axis": [
+            23,
+            104
+          ],
+          "file": "sprites/1400/6.png"
+        },
+        {
+          "element": 7,
+          "axis": [
+            29,
+            101
+          ],
+          "file": "sprites/1400/7.png"
+        }
+      ]
+    }
+  ],
+  "palettes": [
+    {},
+    {
+      "#f7efe7": "#e7eaf7",
+      "#e7d6c6": "#cdcfe4",
+      "#ceb5a5": "#b5acce",
+      "#a5907d": "#9d92b1",
+      "#846b5a": "#685f78",
+      "#a5b5de": "#78aae7",
+      "#8094c4": "#4f87ca",
+      "#4263a5": "#3a4cd7",
+      "#d48363": "#000000",
+      "#e79473": "#e89979",
+      "#bd735a": "#bd7861",
+      "#844231": "#884a3a",
+      "#5a5a63": "#655a55",
+      "#313131": "#3a2e2e"
+    },
+    {
+      "#f7efe7": "#f3e975",
+      "#e7d6c6": "#e2ce4a",
+      "#ceb5a5": "#c3ac2c",
+      "#a5907d": "#a78621",
+      "#846b5a": "#7b6329",
+      "#a5b5de": "#ccbee0",
+      "#8094c4": "#a59baf",
+      "#4263a5": "#747079",
+      "#d48363": "#000000"
+    },
+    {
+      "#f7efe7": "#9b9ba3",
+      "#e7d6c6": "#7f8087",
+      "#ceb5a5": "#636368",
+      "#a5907d": "#47484c",
+      "#846b5a": "#35363a",
+      "#a5b5de": "#848b9e",
+      "#8094c4": "#687281",
+      "#4263a5": "#444a54",
+      "#d48363": "#000000",
+      "#efbd9c": "#e5aa83",
+      "#e79473": "#e08966",
+      "#bd735a": "#b46b52",
+      "#844231": "#793b2b"
+    },
+    {
+      "#f7efe7": "#9891e1",
+      "#e7d6c6": "#776ed2",
+      "#ceb5a5": "#6258c0",
+      "#a5907d": "#4238a9",
+      "#846b5a": "#30305d",
+      "#a5b5de": "#a4a6ee",
+      "#8094c4": "#818bc8",
+      "#4263a5": "#4653b8",
+      "#d48363": "#000000",
+      "#efbd9c": "#f1ad80",
+      "#e79473": "#dc8b6a",
+      "#bd735a": "#b86a4f",
+      "#844231": "#7e462a",
+      "#5a5a63": "#554a5b",
+      "#313131": "#29152b"
+    },
+    {
+      "#f7efe7": "#e2f3df",
+      "#e7d6c6": "#c0dfb9",
+      "#ceb5a5": "#a1c79b",
+      "#a5907d": "#7da578",
+      "#846b5a": "#698a62",
+      "#a5b5de": "#b1a5de",
+      "#8094c4": "#9080c4",
+      "#4263a5": "#5442a5",
+      "#d48363": "#000000"
+    }
+  ]
+}

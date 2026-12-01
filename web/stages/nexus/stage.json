@@ -1,0 +1,1 @@
+{"schema":"muweb.stage/1","name":"Ciudad Nexus","width":640,"height":360,"floor":294,"bounds":[24,616],"spawns":[170,470],"background":"stages/nexus/city.svg","platforms":[[70,200,125],[445,200,125],[249,145,142]],"chests":[[160,294],[490,294]],"exit":598}

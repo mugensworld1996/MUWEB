@@ -1,0 +1,42 @@
+{
+  "key1": {
+    "up": "KeyW",
+    "left": "KeyA",
+    "down": "KeyS",
+    "right": "KeyD",
+    "x": "KeyJ",
+    "y": "KeyK",
+    "a": "KeyU",
+    "b": "KeyI"
+  },
+  "key2": {
+    "up": "ArrowUp",
+    "left": "ArrowLeft",
+    "down": "ArrowDown",
+    "right": "ArrowRight",
+    "x": "Numpad1",
+    "y": "Numpad2",
+    "a": "Numpad4",
+    "b": "Numpad5"
+  },
+  "key3": {
+    "up": "KeyT",
+    "left": "KeyF",
+    "down": "KeyG",
+    "right": "KeyH",
+    "x": "KeyV",
+    "y": "KeyB",
+    "a": "KeyN",
+    "b": "KeyM"
+  },
+  "key4": {
+    "up": "Numpad8",
+    "left": "Numpad7",
+    "down": "Numpad6",
+    "right": "Numpad9",
+    "x": "Numpad0",
+    "y": "NumpadDecimal",
+    "a": "NumpadDivide",
+    "b": "NumpadMultiply"
+  }
+}

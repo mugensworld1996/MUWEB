@@ -1,0 +1,140 @@
+
+> muweb-preview@0.2.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: fight / VS
+ok 1 - fight / VS
+  ---
+  duration_ms: 44.228255
+  type: 'test'
+  ...
+# Subtest: fight / Arcade
+ok 2 - fight / Arcade
+  ---
+  duration_ms: 15.451224
+  type: 'test'
+  ...
+# Subtest: fight / Battle Royale
+ok 3 - fight / Battle Royale
+  ---
+  duration_ms: 41.948149
+  type: 'test'
+  ...
+# Subtest: fight / Survival
+ok 4 - fight / Survival
+  ---
+  duration_ms: 6.829786
+  type: 'test'
+  ...
+# Subtest: fight / Royal Rumble
+ok 5 - fight / Royal Rumble
+  ---
+  duration_ms: 31.153294
+  type: 'test'
+  ...
+# Subtest: fight / Torneo
+ok 6 - fight / Torneo
+  ---
+  duration_ms: 6.320447
+  type: 'test'
+  ...
+# Subtest: fight / Training
+ok 7 - fight / Training
+  ---
+  duration_ms: 23.81873
+  type: 'test'
+  ...
+# Subtest: fight / Watch
+ok 8 - fight / Watch
+  ---
+  duration_ms: 4.434316
+  type: 'test'
+  ...
+# Subtest: platform / VS
+ok 9 - platform / VS
+  ---
+  duration_ms: 46.973909
+  type: 'test'
+  ...
+# Subtest: platform / Battle Royale
+ok 10 - platform / Battle Royale
+  ---
+  duration_ms: 45.375843
+  type: 'test'
+  ...
+# Subtest: platform / Survival
+ok 11 - platform / Survival
+  ---
+  duration_ms: 9.830774
+  type: 'test'
+  ...
+# Subtest: platform / Royal Rumble
+ok 12 - platform / Royal Rumble
+  ---
+  duration_ms: 15.258649
+  type: 'test'
+  ...
+# Subtest: platform / Torneo
+ok 13 - platform / Torneo
+  ---
+  duration_ms: 5.537618
+  type: 'test'
+  ...
+# Subtest: platform / Training
+ok 14 - platform / Training
+  ---
+  duration_ms: 20.506066
+  type: 'test'
+  ...
+# Subtest: platform / Watch
+ok 15 - platform / Watch
+  ---
+  duration_ms: 24.962895
+  type: 'test'
+  ...
+# Subtest: ocho luchadores, mismo runtime con origen mixto
+ok 16 - ocho luchadores, mismo runtime con origen mixto
+  ---
+  duration_ms: 0.732655
+  type: 'test'
+  ...
+# Subtest: ataque nativo aplica daño al migrado
+ok 17 - ataque nativo aplica daño al migrado
+  ---
+  duration_ms: 0.278943
+  type: 'test'
+  ...
+# Subtest: desconexión elimina al invitado
+ok 18 - desconexión elimina al invitado
+  ---
+  duration_ms: 0.178634
+  type: 'test'
+  ...
+# Subtest: aventura abre cofre con ↓ + A
+ok 19 - aventura abre cofre con ↓ + A
+  ---
+  duration_ms: 0.195609
+  type: 'test'
+  ...
+# Subtest: minijuego permite recoger energía
+ok 20 - minijuego permite recoger energía
+  ---
+  duration_ms: 0.238283
+  type: 'test'
+  ...
+# Subtest: host HTTP: archivos, siete invitados, señalización, liberación y rechazo
+ok 21 - host HTTP: archivos, siete invitados, señalización, liberación y rechazo
+  ---
+  duration_ms: 114.170742
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2703.38777

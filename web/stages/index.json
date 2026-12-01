@@ -1,0 +1,1 @@
+[{"id":"stage0","name":"Training Room","origin":"mugen","manifest":"stages/stage0/def.json","capabilities":["fight"]},{"id":"nexus","name":"Ciudad Nexus","origin":"native","manifest":"stages/nexus/stage.json","capabilities":["fight","platform","adventure","mini"]}]

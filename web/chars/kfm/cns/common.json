@@ -1,0 +1,150 @@
+{
+  "states": [
+    {
+      "statedef": 0,
+      "anim": 0,
+      "type": "S",
+      "movetype": "I",
+      "physics": "N",
+      "ctrl": true,
+      "controllers": [],
+      "velset": [
+        0,
+        0
+      ]
+    },
+    {
+      "statedef": 20,
+      "anim": 20,
+      "type": "S",
+      "movetype": "I",
+      "physics": "N",
+      "ctrl": true,
+      "controllers": [
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "command != \"holdfwd\""
+        }
+      ],
+      "velset": [
+        2.4,
+        0
+      ]
+    },
+    {
+      "statedef": 21,
+      "anim": 21,
+      "type": "S",
+      "movetype": "I",
+      "physics": "N",
+      "ctrl": true,
+      "controllers": [
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "command != \"holdback\""
+        }
+      ],
+      "velset": [
+        -2.2,
+        0
+      ]
+    },
+    {
+      "statedef": 11,
+      "anim": 11,
+      "type": "C",
+      "movetype": "I",
+      "physics": "N",
+      "ctrl": true,
+      "controllers": [
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "command != \"holddown\""
+        }
+      ],
+      "velset": [
+        0,
+        0
+      ]
+    },
+    {
+      "statedef": 40,
+      "anim": 40,
+      "type": "S",
+      "movetype": "I",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "ChangeState",
+          "value": 41,
+          "trigger1": "AnimTime = 0"
+        }
+      ],
+      "velset": [
+        0,
+        0
+      ]
+    },
+    {
+      "statedef": 41,
+      "anim": 41,
+      "type": "A",
+      "movetype": "I",
+      "physics": "A",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "VelSet",
+          "x": 2,
+          "trigger1": "command = \"holdfwd\""
+        },
+        {
+          "type": "VelSet",
+          "x": -2,
+          "trigger1": "command = \"holdback\""
+        }
+      ],
+      "velset": [
+        0,
+        -8.4
+      ]
+    },
+    {
+      "statedef": 5000,
+      "anim": 5000,
+      "type": "S",
+      "movetype": "H",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [
+        {
+          "type": "ChangeState",
+          "value": 0,
+          "trigger1": "HitOver"
+        }
+      ],
+      "velset": [
+        -1,
+        0
+      ]
+    },
+    {
+      "statedef": 5110,
+      "anim": 5110,
+      "type": "S",
+      "movetype": "H",
+      "physics": "N",
+      "ctrl": false,
+      "controllers": [],
+      "velset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "global": []
+}

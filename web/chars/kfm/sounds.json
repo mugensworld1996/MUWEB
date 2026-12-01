@@ -1,0 +1,62 @@
+[
+  {
+    "group": 0,
+    "element": 0,
+    "file": "sounds/0/0.wav"
+  },
+  {
+    "group": 0,
+    "element": 1,
+    "file": "sounds/0/1.wav"
+  },
+  {
+    "group": 0,
+    "element": 2,
+    "file": "sounds/0/2.wav"
+  },
+  {
+    "group": 0,
+    "element": 3,
+    "file": "sounds/0/3.wav"
+  },
+  {
+    "group": 0,
+    "element": 4,
+    "file": "sounds/0/4.wav"
+  },
+  {
+    "group": 1,
+    "element": 1,
+    "file": "sounds/1/1.wav"
+  },
+  {
+    "group": 5,
+    "element": 0,
+    "file": "sounds/5/0.wav"
+  },
+  {
+    "group": 6,
+    "element": 0,
+    "file": "sounds/6/0.wav"
+  },
+  {
+    "group": 11,
+    "element": 0,
+    "file": "sounds/11/0.wav"
+  },
+  {
+    "group": 40,
+    "element": 0,
+    "file": "sounds/40/0.wav"
+  },
+  {
+    "group": 100,
+    "element": 0,
+    "file": "sounds/100/0.wav"
+  },
+  {
+    "group": 800,
+    "element": 0,
+    "file": "sounds/800/0.wav"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "Kung Fu Man",
+  "author": "Elecbyte",
+  "profile": "kfm-basico-v1",
+  "files": {
+    "sprite": "sprites.json",
+    "anim": "air.json",
+    "cmd": "cmd.json",
+    "cns": "cns/constants.json",
+    "st": [
+      "cns/common.json",
+      "cns/attacks.json"
+    ],
+    "sound": "sounds.json"
+  }
+}
